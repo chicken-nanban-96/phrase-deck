@@ -1,1 +1,16 @@
-{"name":"翻訳済み文章見せる君！","short_name":"見せる君！","start_url":"./","scope":"./","display":"standalone","background_color":"#f2f6f5","theme_color":"#174d49","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
+{
+  "name": "PhraseDeck. 翻訳済み文章見せる君！",
+  "short_name": "PhraseDeck.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f6f5",
+  "theme_color": "#174d49",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
