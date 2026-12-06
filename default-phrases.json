@@ -8,7 +8,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#bce1f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "May I hold this?",
@@ -19,7 +21,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#bce1f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Where is this from?",
@@ -30,7 +34,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#bce1f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "What mineral is this?",
@@ -41,7 +47,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#bce1f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Is this natural?",
@@ -52,7 +60,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#bce1f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Has this been treated?",
@@ -63,7 +73,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#bce1f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Has this been repaired?",
@@ -74,7 +86,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#bce1f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "What are these inclusions?",
@@ -85,7 +99,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#bce1f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "May I take a photo?",
@@ -96,7 +112,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#bce1f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Do you have any others?",
@@ -107,7 +125,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#bce1f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "How much is this?",
@@ -118,7 +138,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#d8eedc",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Is this the final price?",
@@ -129,7 +151,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#d8eedc",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Could you give me a discount?",
@@ -140,7 +164,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#d8eedc",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "How much for both?",
@@ -151,7 +177,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#d8eedc",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Can I pay by card?",
@@ -162,7 +190,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#d8eedc",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "I'll take this one.",
@@ -173,7 +203,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#d8eedc",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "I'll take both.",
@@ -184,7 +216,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#d8eedc",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "I'm still deciding.",
@@ -195,7 +229,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#fff0b8",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "I'll think about it.",
@@ -206,7 +242,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#fff0b8",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "I'll come back later.",
@@ -217,7 +255,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#fff0b8",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Do you have a label?",
@@ -228,7 +268,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#e2d9f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Could you write down the locality?",
@@ -239,7 +281,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#e2d9f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Which mine is it from?",
@@ -250,7 +294,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#e2d9f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Is this from a new find?",
@@ -261,7 +307,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#e2d9f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Is this water inside?",
@@ -272,7 +320,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#e2d9f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Does it fluoresce under UV?",
@@ -283,7 +333,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#e2d9f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Do you have any aquamarine?",
@@ -294,7 +346,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#e2d9f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Do you have any fluorite?",
@@ -305,7 +359,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#e2d9f5",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Sorry, I don't speak English.",
@@ -316,7 +372,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#ffe0bd",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Could you type it here?",
@@ -327,7 +385,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#ffe0bd",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Could you write it down?",
@@ -338,7 +398,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#ffe0bd",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "One moment, please.",
@@ -349,7 +411,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#ffe0bd",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Could you show me?",
@@ -360,7 +424,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#ffe0bd",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "I'm just looking, thank you.",
@@ -371,7 +437,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#ffe0bd",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "It's beautiful!",
@@ -382,7 +450,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#fbdce6",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "I love this color!",
@@ -393,7 +463,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#fbdce6",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "I've never seen one like this!",
@@ -404,7 +476,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#fbdce6",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "I collect mineral specimens.",
@@ -415,7 +489,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#fbdce6",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "I'm so happy I found this!",
@@ -426,7 +502,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#fbdce6",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "Thank you for your kindness!",
@@ -437,7 +515,9 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#fbdce6",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   },
   {
     "foreign": "See you at the next show!",
@@ -448,6 +528,8 @@
     "size": 60,
     "fg": "#111111",
     "bg": "#fbdce6",
-    "align": "left"
+    "align": "left",
+    "font": "system",
+    "weight": "500"
   }
 ]
